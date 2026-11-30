@@ -1,14 +1,12 @@
 # Calendrier de l'Avent 2026
 
-Mini-application PHP réalisée dans le cadre du TP Git / GitHub (BTS SIO 1A).
+Mini-application PHP réalisée dans le cadre de l'activité Git / GitHub (BTS SIO 1A).
 
 ## Lancer l'application en local
 
-Dans VS Code, ouvrez un terminal puis :
-
-`php -S localhost:8000`
-
-Ouvrez ensuite http://localhost:8000 dans votre navigateur.
+Créer une nouvelle app web PHP locale (cf commandes fournies).
+Clone ce dépôt dans le répertoire de l'application.
+Ouvrez ensuite http://app-name:808X dans votre navigateur.
 
 ## Binôme
 
