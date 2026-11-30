@@ -1,0 +1,30 @@
+<?php
+// Messages cachés derrière chaque case du calendrier.
+// TODO (binôme) : les cases vides affichent un message banal,
+// à vous de les compléter avec de vrais messages !
+$messages = [
+    1  => 'Joyeux 1er décembre !',
+    2  => 'Un chocolat chaud en attendant le Père Noël.',
+    3  => 'Encore rien... à compléter !',
+    4  => 'Encore rien... à compléter !',
+    5  => 'Encore rien... à compléter !',
+    6  => 'Encore rien... à compléter !',
+    7  => 'Encore rien... à compléter !',
+    8  => 'Encore rien... à compléter !',
+    9  => 'Encore rien... à compléter !',
+    10 => 'Encore rien... à compléter !',
+    11 => 'Encore rien... à compléter !',
+    12 => 'Encore rien... à compléter !',
+    13 => 'Encore rien... à compléter !',
+    14 => 'Encore rien... à compléter !',
+    15 => 'Encore rien... à compléter !',
+    16 => 'Encore rien... à compléter !',
+    17 => 'Encore rien... à compléter !',
+    18 => 'Encore rien... à compléter !',
+    19 => 'Encore rien... à compléter !',
+    20 => 'Encore rien... à compléter !',
+    21 => 'Encore rien... à compléter !',
+    22 => 'Encore rien... à compléter !',
+    23 => 'Encore rien... à compléter !',
+    24 => 'Joyeux Noël !',
+];
